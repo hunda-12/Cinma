@@ -1,0 +1,18 @@
+﻿@model Hall
+<form asp-action="Create" method="post">
+    <div>
+        <label>
+            Name
+        </label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div>
+        <label>
+            Capacity
+        </label>
+        <input asp-for="Capacity" class="form-control" />
+    </div>
+    <div>
+        <button type="submit" class="btn btn-primary mt-1">Add</button>
+    </div>
+</form>

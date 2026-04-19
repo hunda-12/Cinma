@@ -1,0 +1,19 @@
+﻿@using Cinma.ViewModels
+@model ShowTimeVM
+<form asp-action="Create" method="post">
+    <div>
+        <label>
+            StartDate
+        </label>
+        <input asp-for="StartTime" class="form-control" type="datetime" />
+    </div>
+    <select asp-for="MovieId" asp-items="@(new SelectList(Model.Movies, "MovieId", "Title"))">
+        <option>--Select Movie--</option>
+    </select>
+    <select asp-for="HallId" asp-items="@(new SelectList(Model.Halls, "HallsId", "Name"))">
+        <option>--Select Movie--</option>
+    </select>
+    <div>
+        <button type="submit" class="btn btn-primary mt-1">Add</button>
+    </div>
+</form>

@@ -1,0 +1,36 @@
+﻿@model Movie
+<form asp-action="Delete" method="post">
+    <div>
+        <label>
+            Id
+        </label>
+        <input asp-for="MovieId" readonly class="form-control" />
+    </div>
+    <div>
+        <label>
+            Title
+        </label>
+        <input asp-for="Title" readonly class="form-control" />
+    </div>
+    <div>
+        <label>
+            Genre
+        </label>
+        <input asp-for="Genre" readonly class="form-control" />
+    </div>
+    <div>
+        <label>
+            Duration
+        </label>
+        <input asp-for="Duration" readonly class="form-control" />
+    </div>
+    <div>
+        <label>
+            ReleaseYear
+        </label>
+        <input asp-for="ReleaseYear" readonly class="form-control" type="date"/>
+    </div>
+    <div>
+        <button type="submit" class="btn btn-danger mt-1">Remove</button>
+    </div>
+</form>

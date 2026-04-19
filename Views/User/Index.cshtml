@@ -1,0 +1,28 @@
+﻿@model List<User>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>PhoneNumber</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    @foreach(var user in Model)
+    {
+        <tbody>
+            <tr>
+               <td>@user.UserId</td>
+               <td>@user.Name</td>
+               <td>@user.Phone</td>
+               <td>
+                   <a href="/User/Edit/@user.UserId" class="btn btn-outline-primary">Edit</a>
+                    <a href="/User/Delete/@user.UserId" class="btn btn-outline-secondary">Delete</a>
+               </td>
+            </tr>
+        </tbody>
+    }
+</table>
+<div>
+    <a href="/User/Create" class="btn btn-primary">Add User</a>
+</div>

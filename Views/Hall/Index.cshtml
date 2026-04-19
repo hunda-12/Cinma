@@ -1,0 +1,27 @@
+﻿@model List<Hall>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Capacity</th>
+        </tr>
+    </thead>
+    @foreach (var hall in Model)
+    {
+        <tbody>
+            <tr>
+                <td>@hall.HallId</td>
+                <td>@hall.Name</td>
+                <td>@hall.Capacity</td>
+                <td>
+                    <a href="/Hall/Edit/@hall.HallId" class="btn btn-outline-primary">Edit</a>
+                    <a href="/Hall/Delete/@hall.HallId" class="btn btn-outline-secondary">Delete</a>
+                </td>
+            </tr>
+        </tbody>
+    }
+</table>
+<div>
+    <a href="/Hall/Create" class="btn btn-primary">Add Hall</a>
+</div>

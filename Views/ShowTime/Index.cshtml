@@ -1,0 +1,29 @@
+﻿@model List<ShowTime>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>StartTime</th>
+            <th>MovieId</th>
+            <th>HallId</th>
+        </tr>
+    </thead>
+    @foreach (var hall in Model)
+    {
+        <tbody>
+            <tr>
+                <td>@hall.HallId</td>
+                <td>@hall.StartTime</td>
+                <td>@hall.MovieId</td>
+                <td>@hall.HallId</td>
+                <td>
+                    <a href="/User/Edit/@hall.HallId" class="btn btn-outline-primary">Edit</a>
+                    <a href="/User/Delete/@@hall.HallId" class="btn btn-outline-secondary">Delete</a>
+                </td>
+            </tr>
+        </tbody>
+    }
+</table>
+<div>
+    <a href="/ShowTime/Create" class="btn btn-primary">Add User</a>
+</div>

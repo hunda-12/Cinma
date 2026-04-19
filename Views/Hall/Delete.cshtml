@@ -1,0 +1,24 @@
+﻿@model Hall
+<form asp-action="Delete" method="post">
+    <div>
+        <label>
+            Id
+        </label>
+        <input asp-for="HallId" readonly class="form-control" />
+    </div>
+    <div>
+        <label>
+            Name
+        </label>
+        <input asp-for="Name" readonly class="form-control" />
+    </div>
+    <div>
+        <label>
+            Capacity
+        </label>
+        <input asp-for="Capacity" readonly class="form-control" />
+    </div>
+    <div>
+        <button type="submit" class="btn btn-danger mt-1">Delete</button>
+    </div>
+</form>
